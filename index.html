@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doctor Appointment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Book Doctor Appointment</h1>
+
+    <form id="booking-form">
+      <label>Patient Name</label>
+<input id="name" type="text" required>
+
+<label>Village</label>
+<input id="village" type="text" required>
+
+<label>Email</label>
+<input id="email" type="email" required>
+
+<label>Phone</label>
+<input id="phone" type="tel" required>
+      <label>Doctor</label>
+      <select id="doctor" required>
+        <option value="">Select doctor</option>
+        <option>Dr. Sivaji - Cardiologist</option>
+        <option>Dr. Divya - Dentist</option>
+        <option>Dr. Mahesh - Orthopedic</option>
+      </select>
+      <label>Date</label>
+      <input type="date" id="date" required />
+
+      <label>Time</label>
+      <select id="time" name="time" required>
+  <option value="">Select time</option>
+</select>
+      <button type="submit">Book Appointment</button>
+    </form>
+
+    <h2>Your Appointments</h2>
+    <ul id="appointment-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    const dateInput = document.getElementById('date');
+    const today = new
+    Date().toISOString().split('T')[0];
+    </script>
+</body>
+</html>
